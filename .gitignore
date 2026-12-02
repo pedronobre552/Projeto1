@@ -1,26 +1,6 @@
-dados/
-data/
-data_agregada/
-data_agragada/
-docs/referencias/
-outputs/
-/analise/resultados/
-meteo/
-jogos/
 .venv/
+.ipynb_checkpoints/
 __pycache__/
 *.py[cod]
 .env
 .env.*
-!.env.example
-
-# Dados de origem e derivados nunca entram no repositorio.
-*.xlsx
-*.xls
-*.csv
-*.parquet
-*.feather
-*.pkl
-
-# PDF de referencia fornecidos pelo utilizador (apenas locais).
-*.pdf

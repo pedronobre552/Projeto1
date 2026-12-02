@@ -1,0 +1,117 @@
+{
+  "fonte": "https://archive-api.open-meteo.com/v1/archive",
+  "coordenadas": "https://api.ipma.pt/open-data/distrits-islands.json",
+  "modelo": "ERA5",
+  "consultas": [
+    {
+      "areas": [
+        "Aveiro",
+        "Beja",
+        "Braga",
+        "Bragança",
+        "Castelo Branco",
+        "Coimbra"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.6413%2C38.0200%2C41.5475%2C41.8076%2C39.8217%2C40.2081&longitude=-8.6535%2C-7.8700%2C-8.4227%2C-6.7606%2C-7.4957%2C-8.4194&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2010-01-01&end_date=2014-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2010_Lisbon_0.json"
+    },
+    {
+      "areas": [
+        "Évora",
+        "Faro",
+        "Guarda",
+        "Leiria",
+        "Lisboa",
+        "Portalegre"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5701%2C37.0146%2C40.5379%2C39.7473%2C38.7660%2C39.2900&longitude=-7.9104%2C-7.9331%2C-7.2647%2C-8.8069%2C-9.1286%2C-7.4200&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2010-01-01&end_date=2014-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2010_Lisbon_6.json"
+    },
+    {
+      "areas": [
+        "Porto",
+        "Santarém",
+        "Setúbal",
+        "Viana do Castelo",
+        "Vila Real",
+        "Viseu"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.1580%2C39.2000%2C38.5246%2C41.6952%2C41.3053%2C40.6585&longitude=-8.6294%2C-8.7400%2C-8.8856%2C-8.8365%2C-7.7440%2C-7.9120&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2010-01-01&end_date=2014-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2010_Lisbon_12.json"
+    },
+    {
+      "areas": [
+        "Aveiro",
+        "Beja",
+        "Braga",
+        "Bragança",
+        "Castelo Branco",
+        "Coimbra"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.6413%2C38.0200%2C41.5475%2C41.8076%2C39.8217%2C40.2081&longitude=-8.6535%2C-7.8700%2C-8.4227%2C-6.7606%2C-7.4957%2C-8.4194&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2015-01-01&end_date=2019-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2015_Lisbon_0.json"
+    },
+    {
+      "areas": [
+        "Évora",
+        "Faro",
+        "Guarda",
+        "Leiria",
+        "Lisboa",
+        "Portalegre"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5701%2C37.0146%2C40.5379%2C39.7473%2C38.7660%2C39.2900&longitude=-7.9104%2C-7.9331%2C-7.2647%2C-8.8069%2C-9.1286%2C-7.4200&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2015-01-01&end_date=2019-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2015_Lisbon_6.json"
+    },
+    {
+      "areas": [
+        "Porto",
+        "Santarém",
+        "Setúbal",
+        "Viana do Castelo",
+        "Vila Real",
+        "Viseu"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.1580%2C39.2000%2C38.5246%2C41.6952%2C41.3053%2C40.6585&longitude=-8.6294%2C-8.7400%2C-8.8856%2C-8.8365%2C-7.7440%2C-7.9120&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2015-01-01&end_date=2019-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2015_Lisbon_12.json"
+    },
+    {
+      "areas": [
+        "Aveiro",
+        "Beja",
+        "Braga",
+        "Bragança",
+        "Castelo Branco",
+        "Coimbra"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.6413%2C38.0200%2C41.5475%2C41.8076%2C39.8217%2C40.2081&longitude=-8.6535%2C-7.8700%2C-8.4227%2C-6.7606%2C-7.4957%2C-8.4194&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2020-01-01&end_date=2024-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2020_Lisbon_0.json"
+    },
+    {
+      "areas": [
+        "Évora",
+        "Faro",
+        "Guarda",
+        "Leiria",
+        "Lisboa",
+        "Portalegre"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=38.5701%2C37.0146%2C40.5379%2C39.7473%2C38.7660%2C39.2900&longitude=-7.9104%2C-7.9331%2C-7.2647%2C-8.8069%2C-9.1286%2C-7.4200&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2020-01-01&end_date=2024-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2020_Lisbon_6.json"
+    },
+    {
+      "areas": [
+        "Porto",
+        "Santarém",
+        "Setúbal",
+        "Viana do Castelo",
+        "Vila Real",
+        "Viseu"
+      ],
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=41.1580%2C39.2000%2C38.5246%2C41.6952%2C41.3053%2C40.6585&longitude=-8.6294%2C-8.7400%2C-8.8856%2C-8.8365%2C-7.7440%2C-7.9120&elevation=nan%2Cnan%2Cnan%2Cnan%2Cnan%2Cnan&start_date=2020-01-01&end_date=2024-12-31&daily=temperature_2m_mean%2Cprecipitation_sum%2Cwind_speed_10m_max%2Ccloud_cover_mean%2Cdaylight_duration%2Csunshine_duration%2Cshortwave_radiation_sum&models=era5&timezone=Europe%2FLisbon&cell_selection=land",
+      "cache": "era5_2020_Lisbon_12.json"
+    }
+  ],
+  "linhas": 98622,
+  "obtido_em": "2026-11-23T15:19:30.033304+00:00"
+}
